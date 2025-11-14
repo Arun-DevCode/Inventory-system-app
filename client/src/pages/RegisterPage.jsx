@@ -22,7 +22,7 @@ function RegisterPage() {
     }
 
     try {
-      const response = await fetch("http://localhost:8142/register", {
+      const response = await fetch("https://api-inverziaa.onrender.com/register", {
         method: "POST",
         headers: {
           "Content-type": "application/json",
